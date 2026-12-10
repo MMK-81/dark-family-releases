@@ -1,6 +1,6 @@
 # Dark Family — دانلود نسخه ویندوز
 
-اپ دسکتاپ **Dark Family**: چت، ویس ۲۰ نفره، اشتراک صفحه با صدا، WatchSync و VPN وایرگارد، همه در یک پنجره.
+اپ دسکتاپ **Dark Family**: سرورهای شخصی و کانال‌های متنی/صوتی، ویس ۲۰ نفره، اشتراک صفحه با صدا، WatchSync و VPN وایرگارد، همه در یک پنجره.
 
 > این ریپو فقط برای **دانلود فایل‌های نصبی** است. کد منبع در یک ریپوی خصوصی نگهداری می‌شود و اینجا هیچ کدی وجود ندارد.
 
@@ -8,17 +8,19 @@
 
 | نسخه | تاریخ | فایل |
 | --- | --- | --- |
-| **1.2.0** (پیشنهادی) | ۱۴۰۵/۰۹/۱۹ | [دانلود `DarkFamily-Setup-1.2.0.exe`](https://github.com/MMK-81/dark-family-releases/releases/download/v1.2.0/DarkFamily-Setup-1.2.0.exe) |
+| **1.3.0** (پیشنهادی) | ۱۴۰۵/۰۹/۱۹ | [دانلود `DarkFamily-Setup-1.3.0.exe`](https://github.com/MMK-81/dark-family-releases/releases/download/v1.3.0/DarkFamily-Setup-1.3.0.exe) |
+| 1.2.0 | ۱۴۰۵/۰۹/۱۹ | [دانلود `DarkFamily-Setup-1.2.0.exe`](https://github.com/MMK-81/dark-family-releases/releases/download/v1.2.0/DarkFamily-Setup-1.2.0.exe) |
 | 1.1.1 | ۱۴۰۵/۰۹/۱۹ | [دانلود `DarkFamily-Setup-1.1.1.exe`](https://github.com/MMK-81/dark-family-releases/releases/download/v1.1.1/DarkFamily-Setup-1.1.1.exe) |
 | 1.1.0 | ۱۴۰۴/۰۹/۱۹ | [دانلود `DarkFamily-Setup-1.1.0.exe`](https://github.com/MMK-81/dark-family-releases/releases/download/v1.1.0/DarkFamily-Setup-1.1.0.exe) |
 | 1.0.0 | ۱۴۰۴/۰۸/۰۱ | [دانلود `DarkFamily-Setup-1.0.0.exe`](https://github.com/MMK-81/dark-family-releases/releases/download/v1.0.0/DarkFamily-Setup-1.0.0.exe) |
 
 صفحه‌ی همه‌ی نسخه‌ها: [Releases](https://github.com/MMK-81/dark-family-releases/releases)
 
-> **توجه:** نسخه‌های ۱.۱.۰ و ۱.۱.۱ به‌صورت ناقص منتشر شده بودند و امکانات جدید در فایل نصب‌شده‌ی آن‌ها وجود ندارد. از نسخه‌ی **۱.۲.۰** استفاده کنید.
+> **توجه:** نسخه‌های ۱.۱.۰ و ۱.۱.۱ به‌صورت ناقص منتشر شده بودند و امکانات جدید در فایل نصب‌شده‌ی آن‌ها وجود ندارد. از نسخه‌ی **۱.۳.۰** استفاده کنید.
 
 ## تغییرات نسخه‌ها
 
+- **1.3.0** — سرورهای شخصی با کانال متنی و صوتی، ورود با کد دعوت، حساب بومی (نام نمایشی، تصویر پروفایل، تغییر رمز، رمزهای ذخیره‌شده و حذف حساب) و وضعیت حضور آنلاین/نامرئی/آفلاین. آدرس جدید: `app.darkfamily.ir`. [توضیحات کامل](https://github.com/MMK-81/dark-family-releases/releases/tag/v1.3.0)
 - **1.2.0** — نسخه‌ی کامل: کیفیت صدا در حین تماس، نقش‌ها و دسترسی کانال، نمایش آی‌پی VPN، اعضای کانال، آپدیت درون‌برنامه‌ای و پنجره‌ی تغییرات نسخه. [توضیحات کامل](https://github.com/MMK-81/dark-family-releases/releases/tag/v1.2.0)
 - **1.1.1** — ⚠️ بیلد ناقص (بدون امکانات جدید). [توضیحات کامل](https://github.com/MMK-81/dark-family-releases/releases/tag/v1.1.1)
 - **1.1.0** — ⚠️ بیلد ناقص (بدون امکانات جدید). [توضیحات کامل](https://github.com/MMK-81/dark-family-releases/releases/tag/v1.1.0)
@@ -40,11 +42,12 @@
 | 1.1.0 | `AFA0D24BA8F024F61F4863EACEBE5599D9A7F2D2ED33DF3FCA55B318164821BE` |
 | 1.1.1 | `88F09126DCE5E31AA247F9C720AD3A968A407A580852E4DBA74C91726C6BB90C` |
 | 1.2.0 | `78E839BC6D236D3BA3549999118228CCF7C473013E2AD257E7BEE9E8E1BFF865` |
+| 1.3.0 | `5BE900FD158086B7F2844E1705F328AF1714A36DEC73A5B7CBCCC3A73604A8DC` |
 
 در PowerShell:
 
 ```powershell
-Get-FileHash .\DarkFamily-Setup-1.2.0.exe -Algorithm SHA256
+Get-FileHash .\DarkFamily-Setup-1.3.0.exe -Algorithm SHA256
 ```
 
 ## نسخه‌های بعدی
