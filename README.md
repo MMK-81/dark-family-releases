@@ -8,7 +8,8 @@
 
 | نسخه | تاریخ | فایل |
 | --- | --- | --- |
-| **1.5.5** (پیشنهادی) | ۱۴۰۵/۰۹/۲۱ | [دانلود `DarkFamily-Setup-1.5.5.exe`](https://github.com/MMK-81/dark-family-releases/releases/download/v1.5.5/DarkFamily-Setup-1.5.5.exe) |
+| **1.5.6** (پیشنهادی) | ۱۴۰۵/۰۹/۲۱ | [دانلود `DarkFamily-Setup-1.5.6.exe`](https://github.com/MMK-81/dark-family-releases/releases/download/v1.5.6/DarkFamily-Setup-1.5.6.exe) |
+| 1.5.5 | ۱۴۰۵/۰۹/۲۱ | [دانلود `DarkFamily-Setup-1.5.5.exe`](https://github.com/MMK-81/dark-family-releases/releases/download/v1.5.5/DarkFamily-Setup-1.5.5.exe) |
 | 1.5.4 | ۱۴۰۵/۰۹/۲۱ | [دانلود `DarkFamily-Setup-1.5.4.exe`](https://github.com/MMK-81/dark-family-releases/releases/download/v1.5.4/DarkFamily-Setup-1.5.4.exe) |
 | 1.5.3 | ۱۴۰۵/۰۹/۲۱ | [دانلود `DarkFamily-Setup-1.5.3.exe`](https://github.com/MMK-81/dark-family-releases/releases/download/v1.5.3/DarkFamily-Setup-1.5.3.exe) |
 | 1.5.2 | ۱۴۰۵/۰۹/۲۰ | [دانلود `DarkFamily-Setup-1.5.2.exe`](https://github.com/MMK-81/dark-family-releases/releases/download/v1.5.2/DarkFamily-Setup-1.5.2.exe) |
@@ -23,10 +24,11 @@
 
 صفحه‌ی همه‌ی نسخه‌ها: [Releases](https://github.com/MMK-81/dark-family-releases/releases)
 
-> **توجه:** نسخه‌های ۱.۱.۰ و ۱.۱.۱ به‌صورت ناقص منتشر شده بودند و امکانات جدید در فایل نصب‌شده‌ی آن‌ها وجود ندارد. از نسخه‌ی **۱.۵.۵** استفاده کنید.
+> **توجه:** نسخه‌های ۱.۱.۰ و ۱.۱.۱ به‌صورت ناقص منتشر شده بودند و امکانات جدید در فایل نصب‌شده‌ی آن‌ها وجود ندارد. از نسخه‌ی **۱.۵.۶** استفاده کنید.
 
 ## تغییرات نسخه‌ها
 
+- **1.5.6** — رفع خطای نصب خودکار آپدیت: خطای `EACCES` و پنجره‌ی «A JavaScript error occurred in the main process» هنگام اجرای نصب‌کننده برطرف شد، درخواست دسترسی ویندوز درست نمایش داده می‌شود و اگر نصب خودکار ممکن نباشد نصب‌کننده به‌صورت معمولی باز می‌شود. [توضیحات کامل](https://github.com/MMK-81/dark-family-releases/releases/tag/v1.5.6)
 - **1.5.5** — صفحه‌ی VPN تمیزتر: حذف کارت‌های توضیحی پایین صفحه و ردیف مشخصات (Server / State / Obfuscation / Last handshake)؛ فقط دکمه‌ی اتصال و پینگ زنده می‌ماند. [توضیحات کامل](https://github.com/MMK-81/dark-family-releases/releases/tag/v1.5.5)
 - **1.5.4** — VPN واقعاً یک‌کلیکی با موتور AmneziaWG همراه برنامه: اتصال و قطع بدون پنجره‌ی دسترسی ویندوز، مبهم‌سازی از طرف سرور بدون پرسیدن کانفیگ، پینگ زنده‌ی سرور و تونل، حذف ورود کانفیگ دستی و چند پروفایل، و حفظ دستگاه هنگام آپدیت. [توضیحات کامل](https://github.com/MMK-81/dark-family-releases/releases/tag/v1.5.4)
 - **1.5.3** — کیفیت صدای ویس به سطح دیسکورد (حذف نویز و اکو، فیلتر لرزش، کمپرسور و لیمیتر اختصاصی)، نرخ بیت پیش‌فرض ۹۶ کیلوبیت تک‌کاناله و حذف DTX؛ دیدن لایو اختیاری با دکمه‌ی «دیدن» و نمایش تمام‌صفحه با دکمه یا دوبار کلیک؛ آپدیت چند برابر سریع‌تر با دانلود موازی، پیشرفت زنده، بررسی SHA-256 و نصب بی‌صدا. [توضیحات کامل](https://github.com/MMK-81/dark-family-releases/releases/tag/v1.5.3)
@@ -60,6 +62,7 @@
 | 1.4.0 | `7A082F4FBBD1EEE96ADFE9EB678EF4CA016D103302AA2BBF9CB61F7A46690A64` |
 | 1.5.0 | `DE097DD945C1C42642050BFFA17A2284B1096516317CE8353B04AD7CC3C7E456` |
 | 1.5.2 | `D2674AFAA02E99C8A327EC266B6822482D56E3996D78650B70D798EC53650A77` |
+| 1.5.6 | `D34D33DE00DECACD7B0FCF27C888B6E27516DEE1CCE372428669229A4A1EF102` |
 | 1.5.5 | `249AE2CC6E66C35C6224D93ED2CC59A01746FFA71A2C060B3580DF456C9EF264` |
 | 1.5.4 | `4779E00C31FA42860B98C577485C8C760819C08BB8C11E827200B8E1CC83106B` |
 | 1.5.3 | `D1CB030D1572B7979A7B70838AB6E70290357D125E67C29E33B7AF8C0E00CD2D` |
