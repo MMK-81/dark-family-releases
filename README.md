@@ -8,7 +8,8 @@
 
 | نسخه | تاریخ | فایل |
 | --- | --- | --- |
-| **1.5.2** (پیشنهادی) | ۱۴۰۵/۰۹/۲۰ | [دانلود `DarkFamily-Setup-1.5.2.exe`](https://github.com/MMK-81/dark-family-releases/releases/download/v1.5.2/DarkFamily-Setup-1.5.2.exe) |
+| **1.5.3** (پیشنهادی) | ۱۴۰۵/۰۹/۲۱ | [دانلود `DarkFamily-Setup-1.5.3.exe`](https://github.com/MMK-81/dark-family-releases/releases/download/v1.5.3/DarkFamily-Setup-1.5.3.exe) |
+| 1.5.2 | ۱۴۰۵/۰۹/۲۰ | [دانلود `DarkFamily-Setup-1.5.2.exe`](https://github.com/MMK-81/dark-family-releases/releases/download/v1.5.2/DarkFamily-Setup-1.5.2.exe) |
 | 1.5.1 | ۱۴۰۵/۰۹/۲۰ | [دانلود `DarkFamily-Setup-1.5.1.exe`](https://github.com/MMK-81/dark-family-releases/releases/download/v1.5.1/DarkFamily-Setup-1.5.1.exe) |
 | 1.5.0 | ۱۴۰۵/۰۹/۲۰ | [دانلود `DarkFamily-Setup-1.5.0.exe`](https://github.com/MMK-81/dark-family-releases/releases/download/v1.5.0/DarkFamily-Setup-1.5.0.exe) |
 | 1.4.0 | ۱۴۰۵/۰۹/۱۹ | [دانلود `DarkFamily-Setup-1.4.0.exe`](https://github.com/MMK-81/dark-family-releases/releases/download/v1.4.0/DarkFamily-Setup-1.4.0.exe) |
@@ -20,10 +21,11 @@
 
 صفحه‌ی همه‌ی نسخه‌ها: [Releases](https://github.com/MMK-81/dark-family-releases/releases)
 
-> **توجه:** نسخه‌های ۱.۱.۰ و ۱.۱.۱ به‌صورت ناقص منتشر شده بودند و امکانات جدید در فایل نصب‌شده‌ی آن‌ها وجود ندارد. از نسخه‌ی **۱.۵.۲** استفاده کنید.
+> **توجه:** نسخه‌های ۱.۱.۰ و ۱.۱.۱ به‌صورت ناقص منتشر شده بودند و امکانات جدید در فایل نصب‌شده‌ی آن‌ها وجود ندارد. از نسخه‌ی **۱.۵.۳** استفاده کنید.
 
 ## تغییرات نسخه‌ها
 
+- **1.5.3** — کیفیت صدای ویس به سطح دیسکورد (حذف نویز و اکو، فیلتر لرزش، کمپرسور و لیمیتر اختصاصی)، نرخ بیت پیش‌فرض ۹۶ کیلوبیت تک‌کاناله و حذف DTX؛ دیدن لایو اختیاری با دکمه‌ی «دیدن» و نمایش تمام‌صفحه با دکمه یا دوبار کلیک؛ آپدیت چند برابر سریع‌تر با دانلود موازی، پیشرفت زنده، بررسی SHA-256 و نصب بی‌صدا. [توضیحات کامل](https://github.com/MMK-81/dark-family-releases/releases/tag/v1.5.3)
 - **1.5.2** — رفع کامل مشکل شنیده نشدن صدای اعضا در تماس ویس و پخش صدای سیستم هنگام اشتراک صفحه؛ کاهش تأخیر میکروفون؛ رفع پخش پیام صوتی در چت با نمایش مدت‌زمان درست و پشتیبانی از seek. [توضیحات کامل](https://github.com/MMK-81/dark-family-releases/releases/tag/v1.5.2)
 - **1.5.1** — رفع خطای اشتراک صفحه در نسخه‌ی نصب‌شده با اجرای بدون دسترسی مدیر؛ رفع خطای تست میکروفون و انتخاب خودکار میکروفون پیش‌فرض؛ حذف کامل بخش شبکه و اتصال همیشه به `app.darkfamily.ir`؛ انتقال «اجرا با شروع ویندوز» به بخش درباره؛ بازطراحی دکمه‌های پیوست/میکروفون/ارسال چت. [توضیحات کامل](https://github.com/MMK-81/dark-family-releases/releases/tag/v1.5.1)
 - **1.5.0** — ارسال عکس، فایل و پیام صوتی در چت با پیش‌نمایش و پخش داخل برنامه؛ تاریخچه‌ی محلی پیام‌ها روی سیستم هر عضو (پاک کردن تاریخچه‌ی سرور آرشیو محلی را از بین نمی‌برد)؛ رفع کامل مشکل میکروفون و بی‌صدایی؛ اشتراک صفحه و صدای سیستم پایدارتر؛ VPN با دکمه‌ی بزرگ مرکزی و نمایش آی‌پی فقط هنگام اتصال؛ تصویر پروفایل در کانال ویس و لیست اعضا؛ نوار ثابت ویس با دکمه‌ی قطع اتصال؛ ترجمه‌ی کامل انگلیسی شامل ساعت، تاریخ، خطاها و فونت. [توضیحات کامل](https://github.com/MMK-81/dark-family-releases/releases/tag/v1.5.0)
@@ -54,12 +56,13 @@
 | 1.4.0 | `7A082F4FBBD1EEE96ADFE9EB678EF4CA016D103302AA2BBF9CB61F7A46690A64` |
 | 1.5.0 | `DE097DD945C1C42642050BFFA17A2284B1096516317CE8353B04AD7CC3C7E456` |
 | 1.5.2 | `D2674AFAA02E99C8A327EC266B6822482D56E3996D78650B70D798EC53650A77` |
+| 1.5.3 | `D1CB030D1572B7979A7B70838AB6E70290357D125E67C29E33B7AF8C0E00CD2D` |
 | 1.5.1 | `17DC1F7B0617B2071E6EFF8E8107756DDE18099A297D798DECEF889B695ED56B` |
 
 در PowerShell:
 
 ```powershell
-Get-FileHash .\DarkFamily-Setup-1.5.2.exe -Algorithm SHA256
+Get-FileHash .\DarkFamily-Setup-1.5.3.exe -Algorithm SHA256
 ```
 
 ## نسخه‌های بعدی
