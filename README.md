@@ -8,7 +8,8 @@
 
 | نسخه | تاریخ | فایل |
 | --- | --- | --- |
-| **1.5.8** (پیشنهادی) | ۱۴۰۵/۰۹/۲۲ | [دانلود `DarkFamily-Setup-1.5.8.exe`](https://github.com/MMK-81/dark-family-releases/releases/download/v1.5.8/DarkFamily-Setup-1.5.8.exe) |
+| **1.5.9** (پیشنهادی) | ۱۴۰۵/۰۹/۲۲ | [دانلود `DarkFamily-Setup-1.5.9.exe`](https://github.com/MMK-81/dark-family-releases/releases/download/v1.5.9/DarkFamily-Setup-1.5.9.exe) |
+| 1.5.8 | ۱۴۰۵/۰۹/۲۲ | [دانلود `DarkFamily-Setup-1.5.8.exe`](https://github.com/MMK-81/dark-family-releases/releases/download/v1.5.8/DarkFamily-Setup-1.5.8.exe) |
 | 1.5.7 | ۱۴۰۵/۰۹/۲۲ | [دانلود `DarkFamily-Setup-1.5.7.exe`](https://github.com/MMK-81/dark-family-releases/releases/download/v1.5.7/DarkFamily-Setup-1.5.7.exe) |
 | 1.5.6 | ۱۴۰۵/۰۹/۲۱ | [دانلود `DarkFamily-Setup-1.5.6.exe`](https://github.com/MMK-81/dark-family-releases/releases/download/v1.5.6/DarkFamily-Setup-1.5.6.exe) |
 | 1.5.5 | ۱۴۰۵/۰۹/۲۱ | [دانلود `DarkFamily-Setup-1.5.5.exe`](https://github.com/MMK-81/dark-family-releases/releases/download/v1.5.5/DarkFamily-Setup-1.5.5.exe) |
@@ -26,10 +27,11 @@
 
 صفحه‌ی همه‌ی نسخه‌ها: [Releases](https://github.com/MMK-81/dark-family-releases/releases)
 
-> **توجه:** نسخه‌های ۱.۱.۰ و ۱.۱.۱ به‌صورت ناقص منتشر شده بودند و امکانات جدید در فایل نصب‌شده‌ی آن‌ها وجود ندارد. از نسخه‌ی **۱.۵.۸** استفاده کنید.
+> **توجه:** نسخه‌های ۱.۱.۰ و ۱.۱.۱ به‌صورت ناقص منتشر شده بودند و امکانات جدید در فایل نصب‌شده‌ی آن‌ها وجود ندارد. از نسخه‌ی **۱.۵.۹** استفاده کنید.
 
 ## تغییرات نسخه‌ها
 
+- **1.5.9** — VPN حالا فقط با برنامه کار می‌کند: با روشن‌شدن ویندوز خودکار وصل نمی‌شود، با بستن برنامه قطع می‌شود و تونل جامانده هم پاک می‌شود؛ نصب‌کننده هنگام به‌روزرسانی سرویس را روی شروع دستی تنظیم می‌کند. بعد از نصب آپدیت، برنامه خودکار دوباره باز می‌شود. [توضیحات کامل](https://github.com/MMK-81/dark-family-releases/releases/tag/v1.5.9)
 - **1.5.8** — برنامه‌ی سبک‌تر و سریع‌تر (نصب‌کننده حدود ۱۲٪ کوچک‌تر)، انتخاب کیفیت اشتراک صفحه (۱۰۸۰p/۷۲۰p/۴۸۰p با ۱۵ تا ۶۰ فریم) و تغییر آن وسط استریم، تمام‌صفحه‌ی مطمئن، پاک‌سازی انتخابی و کاملاً محلی ویدیو/عکس/ویس/تاریخچه/کش بدون حذف هیچ داده‌ای از سرور، و تغییرات نسخه‌ی دوزبانه و کوتاه. [توضیحات کامل](https://github.com/MMK-81/dark-family-releases/releases/tag/v1.5.8)
 - **1.5.7** — حذف ورود خودکار به سرور Dark Family: حساب جدید بدون سرور شروع می‌کند و در اولین ورود یا سرور خودش را می‌سازد یا با کد دعوت وارد می‌شود؛ کد دعوت سرور رسمی `darkfamily` است و کاربران فعلی عضو می‌مانند. اکانت‌های تست هم از سرور حذف شدند. [توضیحات کامل](https://github.com/MMK-81/dark-family-releases/releases/tag/v1.5.7)
 - **1.5.6** — رفع خطای نصب خودکار آپدیت: خطای `EACCES` و پنجره‌ی «A JavaScript error occurred in the main process» هنگام اجرای نصب‌کننده برطرف شد، درخواست دسترسی ویندوز درست نمایش داده می‌شود و اگر نصب خودکار ممکن نباشد نصب‌کننده به‌صورت معمولی باز می‌شود. [توضیحات کامل](https://github.com/MMK-81/dark-family-releases/releases/tag/v1.5.6)
@@ -66,6 +68,7 @@
 | 1.4.0 | `7A082F4FBBD1EEE96ADFE9EB678EF4CA016D103302AA2BBF9CB61F7A46690A64` |
 | 1.5.0 | `DE097DD945C1C42642050BFFA17A2284B1096516317CE8353B04AD7CC3C7E456` |
 | 1.5.2 | `D2674AFAA02E99C8A327EC266B6822482D56E3996D78650B70D798EC53650A77` |
+| 1.5.9 | `A3216327D1627D89ED5CA797D71512646E45259E20F8E9C0C64499E196B2ABBC` |
 | 1.5.8 | `B82DA9CF562B7FB2BEFE11B2477A23C462D47208E069DEBC2F03C11F2E67001F` |
 | 1.5.7 | `C9F06D7075B1E40FA1507749A1ED0E58D9D641DB7BE392F6B19EABE73DF58543` |
 | 1.5.6 | `D34D33DE00DECACD7B0FCF27C888B6E27516DEE1CCE372428669229A4A1EF102` |
@@ -77,7 +80,7 @@
 در PowerShell:
 
 ```powershell
-Get-FileHash .\DarkFamily-Setup-1.5.8.exe -Algorithm SHA256
+Get-FileHash .\DarkFamily-Setup-1.5.9.exe -Algorithm SHA256
 ```
 
 ## نسخه‌های بعدی
