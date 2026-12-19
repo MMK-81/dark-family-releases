@@ -8,7 +8,8 @@
 
 | نسخه | تاریخ | فایل |
 | --- | --- | --- |
-| **1.6.2** (پیشنهادی) | ۱۴۰۵/۰۹/۲۷ | [دانلود `DarkFamily-Setup-1.6.2.exe`](https://github.com/MMK-81/dark-family-releases/releases/download/v1.6.2/DarkFamily-Setup-1.6.2.exe) |
+| **1.6.3** (پیشنهادی) | ۱۴۰۵/۰۹/۲۸ | [دانلود `DarkFamily-Setup-1.6.3.exe`](https://github.com/MMK-81/dark-family-releases/releases/download/v1.6.3/DarkFamily-Setup-1.6.3.exe) |
+| 1.6.2 | ۱۴۰۵/۰۹/۲۷ | [دانلود `DarkFamily-Setup-1.6.2.exe`](https://github.com/MMK-81/dark-family-releases/releases/download/v1.6.2/DarkFamily-Setup-1.6.2.exe) |
 | 1.6.1 | ۱۴۰۵/۰۹/۲۳ | [دانلود `DarkFamily-Setup-1.6.1.exe`](https://github.com/MMK-81/dark-family-releases/releases/download/v1.6.1/DarkFamily-Setup-1.6.1.exe) |
 | 1.6.0 | ۱۴۰۵/۰۹/۲۳ | [دانلود `DarkFamily-Setup-1.6.0.exe`](https://github.com/MMK-81/dark-family-releases/releases/download/v1.6.0/DarkFamily-Setup-1.6.0.exe) |
 | 1.5.9 | ۱۴۰۵/۰۹/۲۲ | [دانلود `DarkFamily-Setup-1.5.9.exe`](https://github.com/MMK-81/dark-family-releases/releases/download/v1.5.9/DarkFamily-Setup-1.5.9.exe) |
@@ -30,10 +31,11 @@
 
 صفحه‌ی همه‌ی نسخه‌ها: [Releases](https://github.com/MMK-81/dark-family-releases/releases)
 
-> **توجه:** نسخه‌های ۱.۱.۰ و ۱.۱.۱ به‌صورت ناقص منتشر شده بودند و امکانات جدید در فایل نصب‌شده‌ی آن‌ها وجود ندارد. از نسخه‌ی **۱.۶.۲** استفاده کنید.
+> **توجه:** نسخه‌های ۱.۱.۰ و ۱.۱.۱ به‌صورت ناقص منتشر شده بودند و امکانات جدید در فایل نصب‌شده‌ی آن‌ها وجود ندارد. از نسخه‌ی **۱.۶.۳** استفاده کنید.
 
 ## تغییرات نسخه‌ها
 
+- **1.6.3** — VPN دو سرور: سرور مستقیم ترکیه به کنار تهران اضافه شد؛ انتخاب تهران یا ترکیه با یک کلیک، سوییچ یک‌کلیکی بین دو سرور، نمایش پینگ واقعی هر سرور روی کارت خودش و پینگ تونل هنگام اتصال، و حفظ اتصال تهران هنگام آپدیت. [توضیحات کامل](https://github.com/MMK-81/dark-family-releases/releases/tag/v1.6.3)
 - **1.6.2** — امنیت و پایداری: دسترسی مهمان‌ها فقط با کد یا رمز معتبر و باطل شدن خودکار با تغییر رمز یا کد دعوت، پاک شدن دسترسی‌های قدیمی بعد از خروج از سرور و اعمال فوری تغییر دسترسی‌ها، محدود شدن پیوست‌ها به کانال خودشان، جلوگیری از نشت اطلاعات سرور به مهمان‌ها و افراد بیرون، ذخیره‌ی مطمئن‌تر داده‌ها و امن‌تر شدن لینک‌ها و آپدیت‌های نسخه‌ی ویندوزی. [توضیحات کامل](https://github.com/MMK-81/dark-family-releases/releases/tag/v1.6.2)
 - **1.6.1** — رفع باگ‌های ۱.۶.۰: دعوت به سرور پیش‌فرض و لینک‌های دعوت وب، منوی واقعی سرور، ترجمه‌ی کامل انگلیسی (کیفیت دوربین، نرخ بیت، حافظه، ساندبورد و درباره) و اعمال واقعی حذف نویز/اکو/تقویت خودکار روی میکروفون. [توضیحات کامل](https://github.com/MMK-81/dark-family-releases/releases/tag/v1.6.1)
 - **1.6.0** — وبکم داخل ویس با کیفیت تطبیقی (۳۶۰p تا ۱۰۸۰p و چند لایه‌ی simulcast)، انتخاب دوربین و کیفیت در تنظیمات صدا، و ساندبورد دیسکوردی با ۱۱ افکت آماده و افزودن صدای دلخواه که روی میکروفون پخش می‌شود. [توضیحات کامل](https://github.com/MMK-81/dark-family-releases/releases/tag/v1.6.0)
@@ -66,6 +68,7 @@
 
 | نسخه | SHA-256 |
 | --- | --- |
+| 1.6.3 | `2F4B749E585C9FBE427D486600699FC121A86D243C5F1D4B478548469635FD78` |
 | 1.6.2 | `DCFE4CB209572A29698E9B9EE2789A21AD185123CF1E77EAF7390AEAD224FD3C` |
 | 1.6.1 | `1C870989CF3FCEC7FEB56D9A85728F18F5506138F2F26C6E84F0AFCDBB78CFFC` |
 | 1.6.0 | `BF0B07E5302A8B9071D9B33C8B4C5E4F43EF36D89E1F79598B7EA168BA9F0062` |
@@ -89,7 +92,7 @@
 در PowerShell:
 
 ```powershell
-Get-FileHash .\DarkFamily-Setup-1.6.2.exe -Algorithm SHA256
+Get-FileHash .\DarkFamily-Setup-1.6.3.exe -Algorithm SHA256
 ```
 
 ## نسخه‌های بعدی
