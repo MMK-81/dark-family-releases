@@ -8,7 +8,8 @@
 
 | نسخه | تاریخ | فایل |
 | --- | --- | --- |
-| **1.6.4** (پیشنهادی) | ۱۴۰۵/۰۹/۲۸ | [دانلود `DarkFamily-Setup-1.6.4.exe`](https://github.com/MMK-81/dark-family-releases/releases/download/v1.6.4/DarkFamily-Setup-1.6.4.exe) |
+| **1.6.5** (پیشنهادی) | ۱۴۰۵/۰۹/۲۹ | [دانلود `DarkFamily-Setup-1.6.5.exe`](https://github.com/MMK-81/dark-family-releases/releases/download/v1.6.5/DarkFamily-Setup-1.6.5.exe) |
+| 1.6.4 | ۱۴۰۵/۰۹/۲۸ | [دانلود `DarkFamily-Setup-1.6.4.exe`](https://github.com/MMK-81/dark-family-releases/releases/download/v1.6.4/DarkFamily-Setup-1.6.4.exe) |
 | 1.6.3 | ۱۴۰۵/۰۹/۲۸ | [دانلود `DarkFamily-Setup-1.6.3.exe`](https://github.com/MMK-81/dark-family-releases/releases/download/v1.6.3/DarkFamily-Setup-1.6.3.exe) |
 | 1.6.2 | ۱۴۰۵/۰۹/۲۷ | [دانلود `DarkFamily-Setup-1.6.2.exe`](https://github.com/MMK-81/dark-family-releases/releases/download/v1.6.2/DarkFamily-Setup-1.6.2.exe) |
 | 1.6.1 | ۱۴۰۵/۰۹/۲۳ | [دانلود `DarkFamily-Setup-1.6.1.exe`](https://github.com/MMK-81/dark-family-releases/releases/download/v1.6.1/DarkFamily-Setup-1.6.1.exe) |
@@ -32,10 +33,11 @@
 
 صفحه‌ی همه‌ی نسخه‌ها: [Releases](https://github.com/MMK-81/dark-family-releases/releases)
 
-> **توجه:** نسخه‌های ۱.۱.۰ و ۱.۱.۱ به‌صورت ناقص منتشر شده بودند و امکانات جدید در فایل نصب‌شده‌ی آن‌ها وجود ندارد. از نسخه‌ی **۱.۶.۴** استفاده کنید.
+> **توجه:** نسخه‌های ۱.۱.۰ و ۱.۱.۱ به‌صورت ناقص منتشر شده بودند و امکانات جدید در فایل نصب‌شده‌ی آن‌ها وجود ندارد. از نسخه‌ی **۱.۶.۵** استفاده کنید.
 
 ## تغییرات نسخه‌ها
 
+- **1.6.5** — رفع مشکل نمایش وضعیت VPN: با جابه‌جایی بین صفحه‌ها و برگشت به صفحه‌ی VPN، وضعیت واقعی اتصال بلافاصله نمایش داده می‌شود و دیگر لحظه‌ای «قطع» دیده نمی‌شود؛ تا مشخص‌شدن وضعیت، «در حال بررسی وضعیت» نشان داده می‌شود و اتصال تهران و ترکیه مثل قبل پایدار است. [توضیحات کامل](https://github.com/MMK-81/dark-family-releases/releases/tag/v1.6.5)
 - **1.6.4** — اتصال پایدار ترکیه: ترافیک ترکیه از مسیر تهران هدایت می‌شود و خروج نهایی همچنان در ترکیه است؛ نصب روی ۱.۶.۳ تنظیمات و دستگاه ترکیه را خودکار به مسیر جدید منتقل می‌کند و کلید فعلی حفظ می‌شود؛ تهران، انتخاب یک‌کلیکی دو سرور و پینگ زنده‌ی هر سرور بدون تغییر می‌مانند. [توضیحات کامل](https://github.com/MMK-81/dark-family-releases/releases/tag/v1.6.4)
 - **1.6.3** — VPN دو سرور: سرور ترکیه به کنار تهران اضافه شد؛ انتخاب تهران یا ترکیه با یک کلیک، سوییچ یک‌کلیکی بین دو سرور، نمایش پینگ واقعی هر سرور روی کارت خودش و پینگ تونل هنگام اتصال، و حفظ اتصال تهران هنگام آپدیت. [توضیحات کامل](https://github.com/MMK-81/dark-family-releases/releases/tag/v1.6.3)
 - **1.6.2** — امنیت و پایداری: دسترسی مهمان‌ها فقط با کد یا رمز معتبر و باطل شدن خودکار با تغییر رمز یا کد دعوت، پاک شدن دسترسی‌های قدیمی بعد از خروج از سرور و اعمال فوری تغییر دسترسی‌ها، محدود شدن پیوست‌ها به کانال خودشان، جلوگیری از نشت اطلاعات سرور به مهمان‌ها و افراد بیرون، ذخیره‌ی مطمئن‌تر داده‌ها و امن‌تر شدن لینک‌ها و آپدیت‌های نسخه‌ی ویندوزی. [توضیحات کامل](https://github.com/MMK-81/dark-family-releases/releases/tag/v1.6.2)
@@ -70,6 +72,7 @@
 
 | نسخه | SHA-256 |
 | --- | --- |
+| 1.6.5 | `6371B478F32A252929E24E72086BE86F796F8D67A9E50C8375C152C2FBBB4896` |
 | 1.6.4 | `85EDC4796AA6E7732638A09ABDB4AB1354608BD78BA841588F15C849080D92A7` |
 | 1.6.3 | `2F4B749E585C9FBE427D486600699FC121A86D243C5F1D4B478548469635FD78` |
 | 1.6.2 | `DCFE4CB209572A29698E9B9EE2789A21AD185123CF1E77EAF7390AEAD224FD3C` |
@@ -95,7 +98,7 @@
 در PowerShell:
 
 ```powershell
-Get-FileHash .\DarkFamily-Setup-1.6.4.exe -Algorithm SHA256
+Get-FileHash .\DarkFamily-Setup-1.6.5.exe -Algorithm SHA256
 ```
 
 ## نسخه‌های بعدی
