@@ -8,7 +8,8 @@
 
 | نسخه | تاریخ | فایل |
 | --- | --- | --- |
-| **1.6.7** (پیشنهادی) | ۱۴۰۵/۰۹/۳۰ | [دانلود `DarkFamily-Setup-1.6.7.exe`](https://github.com/MMK-81/dark-family-releases/releases/download/v1.6.7/DarkFamily-Setup-1.6.7.exe) |
+| **1.6.8** (پیشنهادی) | ۱۴۰۵/۱۰/۰۱ | [دانلود `DarkFamily-Setup-1.6.8.exe`](https://github.com/MMK-81/dark-family-releases/releases/download/v1.6.8/DarkFamily-Setup-1.6.8.exe) |
+| 1.6.7 | ۱۴۰۵/۰۹/۳۰ | [دانلود `DarkFamily-Setup-1.6.7.exe`](https://github.com/MMK-81/dark-family-releases/releases/download/v1.6.7/DarkFamily-Setup-1.6.7.exe) |
 | 1.6.6 | ۱۴۰۵/۰۹/۳۰ | [دانلود `DarkFamily-Setup-1.6.6.exe`](https://github.com/MMK-81/dark-family-releases/releases/download/v1.6.6/DarkFamily-Setup-1.6.6.exe) |
 | 1.6.5 | ۱۴۰۵/۰۹/۲۹ | [دانلود `DarkFamily-Setup-1.6.5.exe`](https://github.com/MMK-81/dark-family-releases/releases/download/v1.6.5/DarkFamily-Setup-1.6.5.exe) |
 | 1.6.4 | ۱۴۰۵/۰۹/۲۸ | [دانلود `DarkFamily-Setup-1.6.4.exe`](https://github.com/MMK-81/dark-family-releases/releases/download/v1.6.4/DarkFamily-Setup-1.6.4.exe) |
@@ -35,10 +36,11 @@
 
 صفحه‌ی همه‌ی نسخه‌ها: [Releases](https://github.com/MMK-81/dark-family-releases/releases)
 
-> **توجه:** نسخه‌های ۱.۱.۰ و ۱.۱.۱ به‌صورت ناقص منتشر شده بودند و امکانات جدید در فایل نصب‌شده‌ی آن‌ها وجود ندارد. از نسخه‌ی **۱.۶.۷** استفاده کنید.
+> **توجه:** نسخه‌های ۱.۱.۰ و ۱.۱.۱ به‌صورت ناقص منتشر شده بودند و امکانات جدید در فایل نصب‌شده‌ی آن‌ها وجود ندارد. از نسخه‌ی **۱.۶.۸** استفاده کنید.
 
 ## تغییرات نسخه‌ها
 
+- **1.6.8** — حالت جدید «تهران UDP» در کنار تهران TCP و WARP اضافه شد؛ گزینه و دکمه‌ی خروج Cloudflare WARP حالا فقط با نام «WARP» نمایش داده می‌شود؛ صفحه‌ی VPN پنج حالت را مرتب‌تر نشان می‌دهد و توضیح حالت فعال هنگام اتصال روشن‌تر است؛ حالت‌های ترکیه TCP و UDP مثل قبل موقتاً در دسترس نیستند و کارت‌هایشان غیرفعال است. [توضیحات کامل](https://github.com/MMK-81/dark-family-releases/releases/tag/v1.6.8)
 - **1.6.7** — نمایش پینگ واقعی سرور هنگام اتصال و رفع عدد اشتباه ۱ میلی‌ثانیه؛ تقویت امنیت برنامه و سرویس برای محافظت بیشتر از حساب‌ها، پیام‌ها، فایل‌ها و به‌روزرسانی‌ها؛ فعال بودن اتصال تهران روی TCP و خروج از WARP و در دسترس نبودن موقت حالت‌های ترکیه TCP و UDP که کارت‌هایشان در برنامه غیرفعال نمایش داده می‌شود. [توضیحات کامل](https://github.com/MMK-81/dark-family-releases/releases/tag/v1.6.7)
 - **1.6.6** — چهار حالت اتصال VPN (اتصال مستقیم به تهران روی TCP، خروج از WARP، ترکیه TCP و ترکیه UDP) با انتخاب یک‌کلیکی و پینگ زنده، و بازی LAN بین دوستان: ساخت اتاق و ورود با کد یا لینک دعوت تا دستگاه‌ها در بازی‌های LAN همدیگر را پیدا کنند. [توضیحات کامل](https://github.com/MMK-81/dark-family-releases/releases/tag/v1.6.6)
 - **1.6.5** — رفع مشکل نمایش وضعیت VPN: با جابه‌جایی بین صفحه‌ها و برگشت به صفحه‌ی VPN، وضعیت واقعی اتصال بلافاصله نمایش داده می‌شود و دیگر لحظه‌ای «قطع» دیده نمی‌شود؛ تا مشخص‌شدن وضعیت، «در حال بررسی وضعیت» نشان داده می‌شود و اتصال تهران و ترکیه مثل قبل پایدار است. [توضیحات کامل](https://github.com/MMK-81/dark-family-releases/releases/tag/v1.6.5)
@@ -76,6 +78,7 @@
 
 | نسخه | SHA-256 |
 | --- | --- |
+| 1.6.8 | `C4BBF7493633BE9FA1A7951390701A2D9968E32FE97809640F82EEB39C29FED1` |
 | 1.6.7 | `6A1236E373472300AC1C95DC546BC5340653E9B95E87DB605C5D1FF7C56D4449` |
 | 1.6.6 | `5DC93DC36F1EBEE7050C794D5E3AAF5C8D418E1887D22D595BB5A9BC1CB3D5E3` |
 | 1.6.5 | `6371B478F32A252929E24E72086BE86F796F8D67A9E50C8375C152C2FBBB4896` |
@@ -104,7 +107,7 @@
 در PowerShell:
 
 ```powershell
-Get-FileHash .\DarkFamily-Setup-1.6.7.exe -Algorithm SHA256
+Get-FileHash .\DarkFamily-Setup-1.6.8.exe -Algorithm SHA256
 ```
 
 ## نسخه‌های بعدی
