@@ -1,6 +1,6 @@
 # Dark Family — دانلود نسخه ویندوز
 
-اپ دسکتاپ **Dark Family**: سرورهای شخصی و کانال‌های متنی/صوتی، ویس ۲۰ نفره، اشتراک صفحه با صدا، VPN مبهم‌سازی‌شده، میان‌بر سراسری میوت میکروفون و حساب کاربری مستقل، همه در یک پنجره.
+اپ دسکتاپ **Dark Family**: سرورهای شخصی و کانال‌های متنی/صوتی، ویس ۲۰ نفره، اشتراک صفحه با صدا، VPN مبهم‌سازی‌شده با تونل انتخابی، میان‌بر سراسری میوت میکروفون و حساب کاربری مستقل، همه در یک پنجره.
 
 > این ریپو فقط برای **دانلود فایل‌های نصبی** است. کد منبع در یک ریپوی خصوصی نگهداری می‌شود و اینجا هیچ کدی وجود ندارد.
 
@@ -8,7 +8,8 @@
 
 | نسخه | تاریخ | فایل |
 | --- | --- | --- |
-| **1.6.10** (پیشنهادی) | ۱۴۰۵/۱۰/۰۲ | [دانلود `DarkFamily-Setup-1.6.10.exe`](https://github.com/MMK-81/dark-family-releases/releases/download/v1.6.10/DarkFamily-Setup-1.6.10.exe) |
+| **1.6.11** (پیشنهادی) | ۱۴۰۵/۱۰/۰۴ | [دانلود `DarkFamily-Setup-1.6.11.exe`](https://github.com/MMK-81/dark-family-releases/releases/download/v1.6.11/DarkFamily-Setup-1.6.11.exe) |
+| 1.6.10 | ۱۴۰۵/۱۰/۰۲ | [دانلود `DarkFamily-Setup-1.6.10.exe`](https://github.com/MMK-81/dark-family-releases/releases/download/v1.6.10/DarkFamily-Setup-1.6.10.exe) |
 | 1.6.9 | ۱۴۰۵/۱۰/۰۲ | [دانلود `DarkFamily-Setup-1.6.9.exe`](https://github.com/MMK-81/dark-family-releases/releases/download/v1.6.9/DarkFamily-Setup-1.6.9.exe) |
 | 1.6.8 | ۱۴۰۵/۱۰/۰۱ | [دانلود `DarkFamily-Setup-1.6.8.exe`](https://github.com/MMK-81/dark-family-releases/releases/download/v1.6.8/DarkFamily-Setup-1.6.8.exe) |
 | 1.6.7 | ۱۴۰۵/۰۹/۳۰ | [دانلود `DarkFamily-Setup-1.6.7.exe`](https://github.com/MMK-81/dark-family-releases/releases/download/v1.6.7/DarkFamily-Setup-1.6.7.exe) |
