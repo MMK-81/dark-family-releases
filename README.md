@@ -8,7 +8,8 @@
 
 | نسخه | تاریخ | فایل |
 | --- | --- | --- |
-| **1.7.3** (پیشنهادی) | ۱۴۰۵/۱۰/۱۰ | [دانلود `DarkFamily-Setup-1.7.3.exe`](https://github.com/MMK-81/dark-family-releases/releases/download/v1.7.3/DarkFamily-Setup-1.7.3.exe) |
+| **1.8.0** (پیشنهادی) | ۱۴۰۵/۱۰/۱۰ | [دانلود `DarkFamily-Setup-1.8.0.exe`](https://github.com/MMK-81/dark-family-releases/releases/download/v1.8.0/DarkFamily-Setup-1.8.0.exe) |
+| 1.7.3 | ۱۴۰۵/۱۰/۱۰ | [دانلود `DarkFamily-Setup-1.7.3.exe`](https://github.com/MMK-81/dark-family-releases/releases/download/v1.7.3/DarkFamily-Setup-1.7.3.exe) |
 | 1.7.2 | ۱۴۰۵/۱۰/۰۹ | [دانلود `DarkFamily-Setup-1.7.2.exe`](https://github.com/MMK-81/dark-family-releases/releases/download/v1.7.2/DarkFamily-Setup-1.7.2.exe) |
 | 1.7.1 | ۱۴۰۵/۱۰/۰۸ | [دانلود `DarkFamily-Setup-1.7.1.exe`](https://github.com/MMK-81/dark-family-releases/releases/download/v1.7.1/DarkFamily-Setup-1.7.1.exe) |
 | 1.7.0 | ۱۴۰۵/۱۰/۰۴ | [دانلود `DarkFamily-Setup-1.7.0.exe`](https://github.com/MMK-81/dark-family-releases/releases/download/v1.7.0/DarkFamily-Setup-1.7.0.exe) |
@@ -44,10 +45,11 @@
 
 صفحه‌ی همه‌ی نسخه‌ها: [Releases](https://github.com/MMK-81/dark-family-releases/releases)
 
-> **توجه:** نسخه‌های ۱.۱.۰ و ۱.۱.۱ به‌صورت ناقص منتشر شده بودند و امکانات جدید در فایل نصب‌شده‌ی آن‌ها وجود ندارد. از نسخه‌ی **۱.۷.۳** استفاده کنید.
+> **توجه:** نسخه‌های ۱.۱.۰ و ۱.۱.۱ به‌صورت ناقص منتشر شده بودند و امکانات جدید در فایل نصب‌شده‌ی آن‌ها وجود ندارد. از نسخه‌ی **۱.۸.۰** استفاده کنید.
 
 ## تغییرات نسخه‌ها
 
+- **1.8.0** — اپدیت جدید: ورود دو مرحله‌ای و امنیت حساب اضافه شد / اعلان‌ها و پنل مدیریت اضافه شد / جستجو، ری‌اکشن و پین در چت اضافه شد / نسخه‌ی وب و موبایل نصب‌پذیر شد / VPN کامل‌تر شد. [توضیحات کامل](https://github.com/MMK-81/dark-family-releases/releases/tag/v1.8.0)
 - **1.7.3** — اپدیت جدید: وضعیت «در حال بازی» درست شد / سرویس اشتراکی VPN اضافه شد / پشتیبانی و ثبت‌نام مستقیم اضافه شد / امنیت بهتر شد. [توضیحات کامل](https://github.com/MMK-81/dark-family-releases/releases/tag/v1.7.3)
 - **1.7.2** — رفع نمایش کاربران دعوت‌نشده در فهرست اعضای سرور و کانال: فهرست اعضای سرور Dark Family و تب «اعضای کانال» فقط اعضای واقعی همان سرور را نشان می‌دهد؛ نقش‌ها و دسترسی‌های کانال فقط به اعضای واقعی قابل تخصیص است و با خروج یا حذف حساب پاک می‌شود؛ عضویت‌های باقی‌مانده از حساب‌های حذف‌شده به‌صورت خودکار از سرورها پاک می‌شوند؛ ورود به سرور فقط با کد دعوت معتبر است؛ همه‌ی امکانات ۱.۷.۱ حفظ شده‌اند. [توضیحات کامل](https://github.com/MMK-81/dark-family-releases/releases/tag/v1.7.2)
 - **1.7.1** — صفحه‌ی VPN ساده و یک‌کلیکی شد: حذف همه‌ی حالت‌های اضافه و منوی انتخاب حالت؛ فقط یک دکمه‌ی بزرگ اتصال و قطع با نمایش IP واقعی تونل، پینگ و کیفیت اتصال؛ تونل انتخابی برای برنامه‌های دلخواه با نمایش آیکون واقعی هر برنامه؛ اتاق خصوصی LAN (ساخت اتاق، ورود با کد یا لینک دعوت و خروج)؛ رفع ورود به اتاق‌های خصوصی LAN و لابی‌های Counter-Strike هم هنگام اتصال VPN و هم بدون تونل؛ عدم نمایش IP تونل در پاسخ‌های عمومی؛ همه‌ی امکانات نسخه‌ی ۱.۷.۰ حفظ شده‌اند. [توضیحات کامل](https://github.com/MMK-81/dark-family-releases/releases/tag/v1.7.1)
@@ -94,6 +96,7 @@
 
 | نسخه | SHA-256 |
 | --- | --- |
+| 1.8.0 | `ECECD815EBBE2694F224E1638FD69739BCA4C5C92D4B1929F664A1143C75AE87` |
 | 1.7.3 | `94D05EE35BFFB712BFE939407940FB62E447EDB8C810FA6EA24A46A1227643C9` |
 | 1.7.2 | `A3948C08CC256AB477A756511553CC32DFC72FD6046031F3E1C4E17F4A9AD61D` |
 | 1.7.1 | `753270C6D5DD72306E6E01E64F26B14AEC05225C7DBB8A77FD916B9E351EF158` |
@@ -131,7 +134,7 @@
 در PowerShell:
 
 ```powershell
-Get-FileHash .\DarkFamily-Setup-1.7.3.exe -Algorithm SHA256
+Get-FileHash .\DarkFamily-Setup-1.8.0.exe -Algorithm SHA256
 ```
 
 ## نسخه‌های بعدی
